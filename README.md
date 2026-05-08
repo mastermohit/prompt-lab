@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Prompt Lab
+
+Prompt Lab is a side-by-side prompt testing workbench for AI engineers.
+
+It lets you write a system prompt and user message separately, run the same prompt against multiple models, compare streamed outputs in parallel, save prompt versions, inspect prompt diffs, and review local run history with token, latency, and cost metadata.
+
+## Current Features
+
+- Separate `system` and `user` prompt inputs
+- Side-by-side model comparison
+- Streaming output for Anthropic and OpenAI models
+- Prompt version save, reload, rename, and delete
+- Visual prompt diff with inline word-level highlighting
+- Run history with saved prompts, output, and usage metadata
+- Estimated token cost per run
+- Local persistence via `localStorage`
+
+## Tech Stack
+
+- Next.js 16 App Router
+- React 19
+- Tailwind CSS 4
+- Anthropic SDK
+- OpenAI SDK
+
+## Supported Models
+
+Anthropic:
+- `claude-sonnet-4-6`
+- `claude-haiku-4-5`
+
+OpenAI:
+- `gpt-4o`
+- `gpt-4.1-mini`
 
 ## Getting Started
 
-First, run the development server:
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Create your local environment file:
+
+```bash
+cp .env.example .env.local
+```
+
+If `cp` is not available on Windows PowerShell, use:
+
+```powershell
+Copy-Item .env.example .env.local
+```
+
+3. Add your API keys to `.env.local`:
+
+```env
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+OPENAI_API_KEY=your_openai_api_key_here
+```
+
+4. Start the app:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev` starts the local dev server
+- `npm run build` creates a production build
+- `npm run lint` runs ESLint
 
-## Learn More
+## Project Notes
 
-To learn more about Next.js, take a look at the following resources:
+- Prompt versions and run history are currently stored in the browser with `localStorage`.
+- The API route lives in `src/app/api/run/route.ts`.
+- The main interface lives in `src/app/page.tsx`.
+- The project uses `next dev --webpack` and `next build --webpack` for compatibility in this Windows environment.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Roadmap Ideas
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Database-backed persistence
+- Auth and multi-device sync
+- Shareable runs and prompt snapshots
+- Prompt variables and templates
+- Richer evaluation rubrics across outputs
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
