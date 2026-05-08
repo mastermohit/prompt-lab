@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --surface-0: #0b0d12;
+  --surface-1: #11141a;
+  --surface-2: #171b23;
+  --surface-3: #202632;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --text-primary: #e5ecf5;
+  --text-secondary: #96a3b8;
+  --text-muted: #6a7588;
+  --accent: #8fb7ff;
+  --accent-strong: #c9ddff;
+  --success: #8bd3a8;
+  --danger: #ff8b8b;
+}
+
+@theme inline {
+  --color-background: var(--surface-0);
+  --color-foreground: var(--text-primary);
+  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(143, 183, 255, 0.12), transparent 28%),
+    radial-gradient(circle at top right, rgba(86, 105, 150, 0.1), transparent 24%),
+    var(--surface-0);
+}
+
+body {
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: rgba(143, 183, 255, 0.25);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.panel {
+  background: linear-gradient(180deg, rgba(32, 38, 50, 0.88), rgba(17, 20, 26, 0.94));
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 50px rgba(3, 8, 20, 0.32);
+}
+
+.scrollbar-subtle {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.25) transparent;
+}
+
+.scrollbar-subtle::-webkit-scrollbar {
+  width: 10px;
+}
+
+.scrollbar-subtle::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.16);
+  border-radius: 999px;
+}
