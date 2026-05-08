@@ -70,3 +70,25 @@ select {
   background: rgba(148, 163, 184, 0.16);
   border-radius: 999px;
 }
+
+.diff-line-added {
+  background: rgba(139, 211, 168, 0.12);
+}
+
+.diff-line-removed {
+  background: rgba(255, 139, 139, 0.12);
+}
+
+.diff-line-unchanged {
+  background: transparent;
+}
+
+.diff-token-added {
+  background: rgba(139, 211, 168, 0.24);
+  border-radius: 0.35rem;
+}
+
+.diff-token-removed {
+  background: rgba(255, 139, 139, 0.24);
+  border-radius: 0.35rem;
+}
