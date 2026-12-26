@@ -1,0 +1,16 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#dog-cam{position:absolute;inset:0}
+#dog-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="dog" data-width="1080" data-height="1920">
+<div id="dog-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><g id="dx"><g transform="translate(-22 -28) rotate(0) scale(1.1 1.1)" opacity="1"><g id="dc"><path d="M10 285L16 210C4 190 6 150 34 130C60 108 96 104 124 92C130 74 142 58 154 48L160 74C176 74 196 82 210 96L250 112C256 118 252 128 244 130L212 140L196 146C184 176 176 196 176 214L186 285L150 285L142 222C120 228 92 228 70 220L58 285L26 285L24 262Z" fill="#0b0909" /><circle cx="184" cy="96" r="4" fill="#fcf6f3"/></g><g id="do"><path d="M10 285L16 210C4 190 6 150 34 130C60 108 96 104 124 92C130 74 142 58 154 48L160 74C176 74 196 82 210 96L250 112C256 118 252 128 244 130L206 134L236 158C236 166 226 170 216 168L186 160C184 176 176 196 176 214L186 285L150 285L142 222C120 228 92 228 70 220L58 285L26 285L24 262Z" fill="#0b0909" /><circle cx="184" cy="96" r="4" fill="#fcf6f3"/><path d="M206 134L214 134L212 143ZM222 132L230 131L227 141ZM214 160L221 163L219 152Z" fill="#fff" /><path d="M200 142L222 160L206 158Z" fill="#b3262e" /></g></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=1.2;
+tl.fromTo("#dog-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+tl.fromTo("#dx",{x:-270},{x:0,duration:.3,ease:"back.out(1.6)"},0);tl.set("#do",{opacity:0},0);[.33,.6,.86].forEach(t=>{tl.set("#do",{opacity:1},t);tl.set("#dc",{opacity:0},t);tl.set("#dx",{x:7},t);tl.set("#dx",{x:0},t+.07);tl.set("#do",{opacity:0},t+.16);tl.set("#dc",{opacity:1},t+.16);});
+window.__timelines["dog"]=tl;}
+</script>
+</template>

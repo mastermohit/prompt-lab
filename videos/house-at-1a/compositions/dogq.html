@@ -1,0 +1,16 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#dogq-cam{position:absolute;inset:0}
+#dogq-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="dogq" data-width="1080" data-height="1920">
+<div id="dogq-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><path d="M0 285C60 282 140 288 270 284L270 289L0 290Z" fill="#0b0909" /><g transform="translate(60 285) scale(0.7 0.7)"><g id="qd"><g transform="translate(0 -285)"><g id="qc"><path d="M10 285L16 210C4 190 6 150 34 130C60 108 96 104 124 92C130 74 142 58 154 48L160 74C176 74 196 82 210 96L250 112C256 118 252 128 244 130L212 140L196 146C184 176 176 196 176 214L186 285L150 285L142 222C120 228 92 228 70 220L58 285L26 285L24 262Z" fill="#0b0909" /><circle cx="184" cy="96" r="4" fill="#fcf6f3"/></g><g id="qo"><path d="M10 285L16 210C4 190 6 150 34 130C60 108 96 104 124 92C130 74 142 58 154 48L160 74C176 74 196 82 210 96L250 112C256 118 252 128 244 130L206 134L236 158C236 166 226 170 216 168L186 160C184 176 176 196 176 214L186 285L150 285L142 222C120 228 92 228 70 220L58 285L26 285L24 262Z" fill="#0b0909" /><circle cx="184" cy="96" r="4" fill="#fcf6f3"/><path d="M206 134L214 134L212 143ZM222 132L230 131L227 141ZM214 160L221 163L219 152Z" fill="#fff" /><path d="M200 142L222 160L206 158Z" fill="#b3262e" /></g></g></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.4667;
+tl.fromTo("#dogq-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+tl.set("#qo",{opacity:0},0);tl.set("#qo",{opacity:1},.55);tl.set("#qc",{opacity:0},.55);tl.set("#qo",{opacity:0},1.35);tl.set("#qc",{opacity:1},1.35);tl.fromTo("#qd",{scaleY:1,svgOrigin:"0 0"},{scaleY:.8,svgOrigin:"0 0",duration:.45,ease:"power2.inOut"},1.55);
+window.__timelines["dogq"]=tl;}
+</script>
+</template>

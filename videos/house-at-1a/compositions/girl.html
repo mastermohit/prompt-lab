@@ -1,0 +1,17 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#girl-cam{position:absolute;inset:0}
+#girl-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="girl" data-width="1080" data-height="1920">
+<div id="girl-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><path d="M0 285C60 282 140 288 270 284L270 289L0 290Z" fill="#0b0909" /><g transform="translate(135 285) scale(2.1 2.1)"><g id="gl"><path d="M-1 -100C-9 -101 -13 -94 -12 -87C-12 -82 -9 -79 -6 -77L-7 -73C-14 -71 -17 -66 -18 -58L-25 -14L-14 -13L-13 -2L-15 0L-2 0L-2 -13L3 -13L3 -2L2 0L13 0L9 -4L9 -14L19 -15L10 -52C11 -64 9 -71 3 -73L3 -77C6 -77 8 -79 7 -82L10 -85L7 -89C7 -96 5 -100 -1 -100Z" fill="#0b0909" /><path d="M-10 -92C-19 -84 -14 -70 -20 -58C-22 -52 -20 -46 -22 -42" fill="none" stroke="#0b0909" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=1.4333;
+tl.fromTo("#girl-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+for(let i=0;i<6;i++)tl.set("#gl",{rotation:i%2?0.9:-0.9,svgOrigin:"0 0"},i*0.27);
+
+window.__timelines["girl"]=tl;}
+</script>
+</template>

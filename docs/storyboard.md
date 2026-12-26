@@ -76,10 +76,10 @@ Times are positions in the original clip's audio, which runs unbroken from start
 | 33 | 1:25.52 | 1.68 | Real | Her gate | The real gate again. The young man is already there. | go to her gate.' `1:25.52` | Callback to shot 2 |
 | 34 | 1:27.20 | 1.18 | Speaker | But… | Quick return to his face for the objection. | I said, `1:27.20` / 'But there's a `1:27.68` | In sync |
 | 35 | 1:28.38 | 1.18 | Drawn | The dog | A huge dog lunges in and fills the frame. | huge dog there `1:28.38` / which barks.' `1:28.96` | – |
-| 36 | 1:29.56 | 2.47 | Drawn | It will not bark | The dog opens its mouth. Nothing. It sits down. | He said, 'The dog `1:29.56` / will not bark.' `1:30.24` | Payoff. No sound effect |
+| 36 | 1:29.56 | 2.47 | Drawn | It will not bark | The dog opens its mouth. Nothing. It sinks down. | He said, 'The dog `1:29.56` / will not bark.' `1:30.24` | Payoff. No sound effect |
 | 37 | 1:32.03 | 2.15 | Speaker | One hour | Back in the car, the gate behind him. | One hour passed, `1:32.87` | Uses the footage's own cut at 1:32.03 |
-| 38 | 1:34.18 | 0.96 | Drawn | Two hours | The boy at the gate. His shadow is longer. | two hours passed, `1:34.18` | Same frame, new state |
-| 39 | 1:35.14 | 2.86 | Drawn | Two and a half | Shadow across the whole frame. He has sat down. | two-and-a-half `1:35.14` / hours passed `1:36.30` | – |
+| 38 | 1:34.18 | 0.96 | Drawn | Two hours | The boy at the gate. A red sun climbs across the sky. | two hours passed, `1:34.18` | Same frame, new state |
+| 39 | 1:35.14 | 2.86 | Drawn | Two and a half | He has sat down. The sun crosses over and sinks behind the gate. | two-and-a-half `1:35.14` / hours passed `1:36.30` | – |
 | 40 | 1:38.00 | 3.58 | Speaker | No Beloved | Traffic wipes past; he grins. | and there was `1:39.20` / no Beloved. `1:39.72` | In sync |
 | 41 | 1:41.58 | 2.66 | Drawn | Nothing | The gate, empty. All the writing vanishes. | Nothing. `1:41.58` | The only blank page in the film |
 | 42 | 1:44.24 | 2.20 | Speaker | Heavy heart | His face drops. | With a heart as `1:44.24` | In sync |

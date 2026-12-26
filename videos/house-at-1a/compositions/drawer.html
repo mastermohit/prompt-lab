@@ -1,0 +1,18 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#drawer-cam{position:absolute;inset:0}
+#drawer-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="drawer" data-width="1080" data-height="1920">
+<div id="drawer-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><g transform="translate(135 285) scale(1 1)"><g id="pl"><g transform="translate(-135 -285)"><g transform="translate(70 262) rotate(-12) scale(1.25 1.25)" opacity="1"><rect x="-22" y="-14" width="44" height="28" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M-22 -14L0 4L22 -14" fill="none" stroke="#0b0909" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="4" r="4.500" fill="#b3262e"/></g><g transform="translate(130 268) rotate(6) scale(1.25 1.25)" opacity="1"><rect x="-22" y="-14" width="44" height="28" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M-22 -14L0 4L22 -14" fill="none" stroke="#0b0909" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="4" r="4.500" fill="#b3262e"/></g><g transform="translate(196 260) rotate(14) scale(1.25 1.25)" opacity="1"><rect x="-22" y="-14" width="44" height="28" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M-22 -14L0 4L22 -14" fill="none" stroke="#0b0909" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="4" r="4.500" fill="#b3262e"/></g><g transform="translate(104 236) rotate(18) scale(1.25 1.25)" opacity="1"><rect x="-22" y="-14" width="44" height="28" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M-22 -14L0 4L22 -14" fill="none" stroke="#0b0909" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="4" r="4.500" fill="#b3262e"/></g><g transform="translate(166 234) rotate(-10) scale(1.25 1.25)" opacity="1"><rect x="-22" y="-14" width="44" height="28" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M-22 -14L0 4L22 -14" fill="none" stroke="#0b0909" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="4" r="4.500" fill="#b3262e"/></g></g></g></g><g id="fl"><g transform="translate(138 205) scale(1 1)"><g id="fr"><g transform="translate(0 0) rotate(0) scale(1.7 1.7)" opacity="1"><rect x="-22" y="-14" width="44" height="28" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M-22 -14L0 4L22 -14" fill="none" stroke="#0b0909" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="4" r="4.500" fill="#b3262e"/></g></g></g></g><g id="fs"><path d="M100 60L104 108M136 36L137 98M176 58L172 104" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.4667;
+tl.fromTo("#drawer-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+tl.fromTo("#fl",{y:-330},{y:0,duration:1.27,ease:"power1.in"},0);tl.fromTo("#fr",{rotation:-60,svgOrigin:"0 0"},{rotation:-14,svgOrigin:"0 0",duration:1.27,ease:"sine.inOut"},0);
+tl.fromTo("#fs",{y:-150},{y:10,duration:1.2,ease:"power1.in"},0);tl.set("#fs",{opacity:0},1.27);
+tl.fromTo("#pl",{scaleY:1,svgOrigin:"0 0"},{scaleY:.9,svgOrigin:"0 0",duration:.07},1.27);tl.to("#pl",{scaleY:1,duration:.3,ease:"back.out(3)"},1.36);
+window.__timelines["drawer"]=tl;}
+</script>
+</template>

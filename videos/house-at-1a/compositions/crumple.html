@@ -1,0 +1,18 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#crumple-cam{position:absolute;inset:0}
+#crumple-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="crumple" data-width="1080" data-height="1920">
+<div id="crumple-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><g id="ck"><g transform="translate(140 172) scale(1 1)"><g id="cl"><g transform="translate(0 0) rotate(0) scale(3 3)" opacity="1"><rect x="-22" y="-14" width="44" height="28" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M-22 -14L0 4L22 -14" fill="none" stroke="#0b0909" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="4" r="4.500" fill="#b3262e"/></g></g></g><g transform="translate(140 172) scale(1 1)"><g id="cr"><g transform="translate(-140 -172)"><path d="M88 150L112 116L140 124L168 108L194 142L188 168L204 194L172 224L144 216L112 232L86 204L96 178Z" fill="#fff" stroke="#0b0909" stroke-width="3" stroke-linejoin="round"/><path d="M112 116L126 160L96 178M168 108L154 154L188 168M126 160L154 154L148 190L172 224M148 190L112 232M126 160L118 196" fill="none" stroke="#0b0909" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="140" cy="172" r="8" fill="#b3262e"/></g></g></g></g><g id="cn"><path d="M0 285L0 246C40 226 60 214 84 226L128 250C140 258 170 256 196 236L206 246C190 276 150 290 110 285Z" fill="#0b0909" /></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.1333;
+tl.fromTo("#crumple-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+tl.fromTo("#cn",{y:60},{y:0,duration:.4,ease:"power2.out"},0);tl.set("#cr",{opacity:0},0);
+tl.to("#cl",{scaleX:.62,scaleY:1.12,rotation:-9,svgOrigin:"0 0",duration:.16},.42);tl.set("#cl",{opacity:0},.6);tl.set("#cr",{opacity:1},.6);
+[[1.12,1.0,0,.6],[1.0,.86,14,.85],[.82,.9,-10,1.1],[.72,.7,8,1.4]].forEach(([a,b,r,t])=>tl.set("#cr",{scaleX:a,scaleY:b,rotation:r,svgOrigin:"0 0"},t));tl.fromTo("#ck",{y:0},{y:26,duration:.9,ease:"power1.in"},.7);
+window.__timelines["crumple"]=tl;}
+</script>
+</template>

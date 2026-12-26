@@ -1,0 +1,16 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#age-cam{position:absolute;inset:0}
+#age-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="age" data-width="1080" data-height="1920">
+<div id="age-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><g transform="translate(58 92) scale(0.9 0.9)"><g id="ag"><path d="M26 84C8 104 18 130 4 152C-4 168 4 186 -4 204" fill="none" stroke="#0b0909" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><g id="ag-p"><path d="M26 84C8 104 18 130 4 152C-4 168 4 186 -4 204" fill="none" stroke="#0b0909" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M70 8C40 8 24 32 25 60C26 84 36 98 38 112C39 128 24 138 2 152L-6 215L152 215C150 176 134 158 112 149C104 145 102 138 104 131C112 133 121 131 123 124C124 119 121 116 123 112C126 110 125 107 123 105C127 103 126 100 124 97C127 93 135 92 134 87C132 80 125 71 124 60C124 28 100 8 70 8Z" fill="#0b0909" /><g id="ag-h"><path d="M72 3C36 0 16 28 18 60C19 82 26 92 40 98C54 92 58 78 60 64C82 62 108 54 122 44C116 18 98 4 72 3Z" fill="#0b0909" stroke="#0b0909" stroke-width="2"/><path d="M30 40C44 22 78 18 104 30M26 60C40 40 70 34 112 38M32 78C46 58 66 50 92 51" fill="none" stroke="#0b0909" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.6333;
+tl.fromTo("#age-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+[["#5b4d4d",.66],["#a89898",1.32],["#fbf5f3",1.98]].forEach(([c,t])=>{tl.set("#ag-h path",{fill:c},t);tl.set("#ag-p path",{stroke:c},t);});
+window.__timelines["age"]=tl;}
+</script>
+</template>

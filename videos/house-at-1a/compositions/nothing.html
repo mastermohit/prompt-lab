@@ -1,0 +1,16 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#nothing-cam{position:absolute;inset:0}
+#nothing-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="nothing" data-width="1080" data-height="1920">
+<div id="nothing-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><g transform="translate(0 0) rotate(0) scale(1 1)" opacity="1"><path d="M14 285L14 118L40 116L40 285Z" fill="#0b0909" /><path d="M230 285L230 116L256 118L256 285Z" fill="#0b0909" /><path d="M9 119L45 113L45 107L9 112Z" fill="#0b0909" /><path d="M225 113L261 119L261 112L225 107Z" fill="#0b0909" /><rect x="19" y="160" width="15" height="13" fill="#fcf6f3"/><text x="26.500" y="170" font-size="9" text-anchor="middle" font-family="EB Garamond" font-weight="700" fill="#b3262e">1A</text><rect x="44" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="53" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="62" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="71" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="80" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="89" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="98" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="107" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="116" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="125" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="134" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="143" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="152" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="161" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="170" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="179" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="188" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="197" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="206" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="215" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="224" y="134" width="4.500" height="151" fill="#0b0909"/><rect x="40" y="146" width="190" height="6" fill="#0b0909"/><rect x="40" y="262" width="190" height="7" fill="#0b0909"/></g><path d="M0 285C60 282 140 288 270 284L270 289L0 290Z" fill="#0b0909" /></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.6667;
+tl.fromTo("#nothing-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1,duration:D,ease:"none"},0);
+
+window.__timelines["nothing"]=tl;}
+</script>
+</template>

@@ -1,0 +1,16 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#seer-cam{position:absolute;inset:0}
+#seer-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="seer" data-width="1080" data-height="1920">
+<div id="seer-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><path d="M0 285C60 282 140 288 270 284L270 289L0 290Z" fill="#0b0909" /><g transform="translate(84 285) scale(1.6 1.6)"><g id="se"><path d="M-22 0L-20 -44L22 -44L24 0M-20 -44L-26 -100" fill="none" stroke="#0b0909" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 -112C-12 -112 -16 -105 -15 -98C-15 -93 -12 -90 -9 -88C-20 -84 -24 -76 -23 -62L-20 -38L18 -38L18 0L32 0L26 -5L30 -46C30 -52 26 -54 20 -54L2 -55L2 -72C8 -78 4 -84 -1 -87C6 -84 6 -92 6 -95L8 -98L5 -101C5 -108 2 -112 -4 -112Z" fill="#0b0909" /><g id="sa"><path d="M0 -76L26 -90L28 -112" fill="none" stroke="#0b0909" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g></g><g transform="translate(204 287) scale(-1.5 1.5)"><g id="sb"><path d="M0 -106C-8 -107 -12 -100 -11 -94C-11 -89 -8 -86 -5 -84L-5 -80C-13 -79 -16 -73 -16 -66L-17 -40L-14 -40L-15 -22L-12 -22L-13 -3L-14 0L0 0L0 -20L2 -20L2 -3L1 0L15 0L10 -4L12 -22L15 -22L13 -40L15 -66C15 -74 11 -79 4 -80L4 -84C7 -84 8 -86 8 -89L11 -92L8 -96C8 -102 6 -106 0 -106Z" fill="#0b0909" /></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=3.4333;
+tl.fromTo("#seer-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+tl.fromTo("#sb",{rotation:0,svgOrigin:"0 0"},{rotation:8,svgOrigin:"0 0",duration:.9,ease:"power2.out"},.3);tl.fromTo("#sa",{rotation:88,svgOrigin:"0 -76"},{rotation:0,svgOrigin:"0 -76",duration:.45,ease:"back.out(1.8)"},2.43);
+window.__timelines["seer"]=tl;}
+</script>
+</template>

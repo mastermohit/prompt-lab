@@ -1,0 +1,18 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#tea-cam{position:absolute;inset:0}
+#tea-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="tea" data-width="1080" data-height="1920">
+<div id="tea-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><path d="M0 287C60 284 140 290 270 286L270 291L0 292Z" fill="#0b0909" /><path d="M30 220L100 220C100 256 86 274 65 274C44 274 30 256 30 220Z" fill="#0b0909" /><path d="M98 230C122 226 120 256 90 256" fill="none" stroke="#0b0909" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 279L110 279L96 286L34 286Z" fill="#0b0909" /><path d="M146 220L216 220C216 256 202 274 181 274C160 274 146 256 146 220Z" fill="#0b0909" /><path d="M214 230C238 226 236 256 206 256" fill="none" stroke="#0b0909" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M136 279L226 279L212 286L150 286Z" fill="#0b0909" /><path id="st1" d="M64 208C46 184 82 168 64 142C50 122 76 110 68 92" fill="none" stroke="#b3262e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100 120" stroke-dashoffset="110"/><path id="st2" d="M180 208C162 184 198 168 180 142C166 122 192 110 184 92" fill="none" stroke="#b3262e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100 120" stroke-dashoffset="110"/></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.8333;
+tl.fromTo("#tea-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+tl.fromTo("#st1",{strokeDashoffset:110},{strokeDashoffset:0,duration:0.9,ease:"power1.out",autoRound:false},0.1);
+tl.fromTo("#st2",{strokeDashoffset:110},{strokeDashoffset:0,duration:0.9,ease:"power1.out",autoRound:false},1.33);
+
+window.__timelines["tea"]=tl;}
+</script>
+</template>

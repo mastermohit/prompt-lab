@@ -1,0 +1,16 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#feet-cam{position:absolute;inset:0}
+#feet-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="feet" data-width="1080" data-height="1920">
+<div id="feet-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><path d="M0 285C60 282 140 288 270 284L270 289L0 290Z" fill="#0b0909" /><path d="M20 -40L20 210C18 236 16 250 18 262L16 285L88 285C90 272 76 266 62 260C58 240 62 220 62 200L62 -40Z" fill="#0b0909" /><path d="M70 -40L70 214C68 240 66 252 68 264L66 285L138 285C140 272 126 266 112 260C108 240 112 220 112 200L112 -40Z" fill="#0b0909" /><g id="fp"><g transform="translate(244 274) scale(1.05 1.05)"><g id="fg"><path d="M-1 -100C-9 -101 -13 -94 -12 -87C-12 -82 -9 -79 -6 -77L-7 -73C-14 -71 -17 -66 -18 -58L-25 -14L-14 -13L-13 -2L-15 0L-2 0L-2 -13L3 -13L3 -2L2 0L13 0L9 -4L9 -14L19 -15L10 -52C11 -64 9 -71 3 -73L3 -77C6 -77 8 -79 7 -82L10 -85L7 -89C7 -96 5 -100 -1 -100Z" fill="#0b0909" /><path d="M-10 -92C-19 -84 -14 -70 -20 -58C-22 -52 -20 -46 -22 -42" fill="none" stroke="#0b0909" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 -66L20 -92" fill="none" stroke="#0b0909" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g></g><g id="fk"><path d="M170 180L166 214M200 166L198 204M228 180L226 212" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=1.6667;
+tl.fromTo("#feet-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+tl.fromTo("#fp",{y:-230},{y:0,duration:.42,ease:"power2.in"},0);tl.fromTo("#fg",{rotation:-20,svgOrigin:"0 0"},{rotation:-88,svgOrigin:"0 0",duration:.42,ease:"power1.in"},0);tl.to("#fp",{y:-9,duration:.09,ease:"power1.out"},.42);tl.to("#fp",{y:0,duration:.09,ease:"power1.in"},.51);tl.set("#fk",{opacity:0},0);tl.set("#fk",{opacity:1},.1);tl.set("#fk",{opacity:0},.62);
+window.__timelines["feet"]=tl;}
+</script>
+</template>

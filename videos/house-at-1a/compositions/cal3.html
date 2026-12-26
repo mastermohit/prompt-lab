@@ -1,0 +1,17 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#cal3-cam{position:absolute;inset:0}
+#cal3-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="cal3" data-width="1080" data-height="1920">
+<div id="cal3-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><rect x="22" y="130" width="66" height="84" fill="#fff" stroke="#0b0909" stroke-width="3"/><rect x="22" y="130" width="66" height="20" fill="#0b0909"/><circle cx="38" cy="130" r="4" fill="#fff" stroke="#0b0909" stroke-width="2"/><circle cx="72" cy="130" r="4" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M30 158C50 176 64 190 81 207M80 157C64 178 46 192 31 206" fill="none" stroke="#b3262e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="102" y="130" width="66" height="84" fill="#fff" stroke="#0b0909" stroke-width="3"/><rect x="102" y="130" width="66" height="20" fill="#0b0909"/><circle cx="118" cy="130" r="4" fill="#fff" stroke="#0b0909" stroke-width="2"/><circle cx="152" cy="130" r="4" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M110 158C130 176 144 190 161 207M160 157C144 178 126 192 111 206" fill="none" stroke="#b3262e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="130" width="66" height="84" fill="#fff" stroke="#0b0909" stroke-width="3"/><rect x="182" y="130" width="66" height="20" fill="#0b0909"/><circle cx="198" cy="130" r="4" fill="#fff" stroke="#0b0909" stroke-width="2"/><circle cx="232" cy="130" r="4" fill="#fff" stroke="#0b0909" stroke-width="2"/><path id="c3" d="M212 150C168 148 174 222 218 220C266 216 258 142 206 154" fill="none" stroke="#b3262e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100 120" stroke-dashoffset="110"/></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.3667;
+tl.fromTo("#cal3-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.04,duration:D,ease:"none"},0);
+tl.fromTo("#c3",{strokeDashoffset:110},{strokeDashoffset:0,duration:0.5,ease:"power1.inOut",autoRound:false},0.2);
+
+window.__timelines["cal3"]=tl;}
+</script>
+</template>

@@ -1,0 +1,16 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#letter-cam{position:absolute;inset:0}
+#letter-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="letter" data-width="1080" data-height="1920">
+<div id="letter-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><path d="M0 285C60 282 140 288 270 284L270 289L0 290Z" fill="#0b0909" /><g transform="translate(48 212) scale(0.62 0.62)"><g id="lt"><g transform="translate(0 0) rotate(0) scale(1 1)" opacity="1"><rect x="-22" y="-14" width="44" height="28" fill="#fff" stroke="#0b0909" stroke-width="2"/><path d="M-22 -14L0 4L22 -14" fill="none" stroke="#0b0909" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="4" r="4.500" fill="#b3262e"/></g></g></g><g transform="translate(82 285) scale(1.75 1.75)"><g id="lb"><path d="M0 -106C-8 -107 -12 -100 -11 -94C-11 -89 -8 -86 -5 -84L-5 -80C-13 -79 -16 -73 -16 -66L-17 -40L-14 -40L-15 -22L-12 -22L-13 -3L-14 0L0 0L0 -20L2 -20L2 -3L1 0L15 0L10 -4L12 -22L15 -22L13 -40L15 -66C15 -74 11 -79 4 -80L4 -84C7 -84 8 -86 8 -89L11 -92L8 -96C8 -102 6 -106 0 -106Z" fill="#0b0909" /><path d="M-14 -70L-26 -52L-16 -42" fill="none" stroke="#0b0909" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(206 285) scale(-1.6 1.6)"><g id="lg"><path d="M-1 -100C-9 -101 -13 -94 -12 -87C-12 -82 -9 -79 -6 -77L-7 -73C-14 -71 -17 -66 -18 -58L-25 -14L-14 -13L-13 -2L-15 0L-2 0L-2 -13L3 -13L3 -2L2 0L13 0L9 -4L9 -14L19 -15L10 -52C11 -64 9 -71 3 -73L3 -77C6 -77 8 -79 7 -82L10 -85L7 -89C7 -96 5 -100 -1 -100Z" fill="#0b0909" /><path d="M-10 -92C-19 -84 -14 -70 -20 -58C-22 -52 -20 -46 -22 -42" fill="none" stroke="#0b0909" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.7333;
+tl.fromTo("#letter-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+for(let i=0;i<16;i++)tl.set("#lt",{rotation:i%2?-8:-20,svgOrigin:"0 0"},i*.17);tl.fromTo("#lb",{rotation:0,svgOrigin:"0 0"},{rotation:3.5,svgOrigin:"0 0",duration:.5,ease:"power2.out"},.1);tl.to("#lb",{rotation:-2.5,duration:.35,ease:"power2.inOut"},1.35);
+window.__timelines["letter"]=tl;}
+</script>
+</template>
