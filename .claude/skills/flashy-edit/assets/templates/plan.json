@@ -1,0 +1,33 @@
+{
+ "title": "<film title>",
+ "source": "<path to the clip>",
+ "fps": 30,
+ "canvas": [1080, 1920],
+ "flash": "undecided",
+ "beat": null,
+ "captions": {"top_left": "<TITLE>\n<LINE 2>", "top_right": "<LINE 1>\n<LINE 2>", "bottom": "<ONE LINE>"},
+ "audio": {"keep": true, "fade_out": 0.25},
+ "approvals": {"brief": "", "flash": "", "plan": ""},
+ "drawings": {
+  "subject": {"title": "TECHNICAL SCHEMATIC: SUBJECT", "items": [
+   {"slot": "tl", "text": "<PART>", "point": [0.4, 0.3]},
+   {"slot": "br", "text": "<PART>", "point": [0.6, 0.7]}
+  ]}
+ },
+ "shots": [
+  {"len": 8, "do": "photo", "section": "barrage"},
+  {"len": 8, "do": "heat", "section": "barrage", "hud": "frame"},
+  {"len": 8, "do": "chalk", "section": "barrage", "src": 16, "labels": "subject"},
+  {"len": 8, "do": "draw", "section": "barrage", "src": 16, "labels": "subject"},
+  {"len": 10, "do": "thresh", "section": "barrage"},
+  {"len": 8, "do": "photo", "section": "barrage", "tiles": [2, 14]},
+  {"len": 20, "do": "photo", "section": "body", "scene": true},
+  {"len": 5, "do": "neg", "section": "body"},
+  {"len": 20, "do": "photo", "section": "body"},
+  {"len": 90, "do": "photo", "section": "hold", "scene": true},
+  {"len": 6, "do": "heat", "section": "release", "scene": true, "hud": "handles"},
+  {"len": 12, "do": "photo", "section": "release"},
+  {"len": 10, "do": "spiral", "section": "release"},
+  {"len": 14, "do": "black", "section": "tail"}
+ ]
+}
