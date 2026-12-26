@@ -1,0 +1,5 @@
+# Third-party footage and voice: kept out of the repo
+assets/*.mp4
+assets/*.m4a
+.hyperframes/
+renders/

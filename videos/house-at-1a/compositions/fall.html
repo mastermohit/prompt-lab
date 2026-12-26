@@ -1,0 +1,18 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#fall-cam{position:absolute;inset:0}
+#fall-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="fall" data-width="1080" data-height="1920">
+<div id="fall-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><g id="streaks"><path d="M34 60L33 14" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M228 30L227 -16" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 190L59 144" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M212 170L211 124" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 300L99 254" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M242 320L241 274" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 370L23 324" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 420L149 374" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M190 480L189 434" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 500L69 454" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M236 540L235 494" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 560L119 514" fill="none" stroke="#b3262e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g><g id="f-pos"><g id="f-rot"><g transform="translate(0 72) rotate(0) scale(1.35 1.35)" opacity="1"><path d="M0 -106C-8 -107 -12 -100 -11 -94C-11 -89 -8 -86 -5 -84L-5 -80C-13 -79 -16 -73 -16 -66L-17 -40L-14 -40L-15 -22L-12 -22L-13 -3L-14 0L0 0L0 -20L2 -20L2 -3L1 0L15 0L10 -4L12 -22L15 -22L13 -40L15 -66C15 -74 11 -79 4 -80L4 -84C7 -84 8 -86 8 -89L11 -92L8 -96C8 -102 6 -106 0 -106Z" fill="#0b0909" /><path d="M-14 -70L-36 -92M13 -70L38 -88" fill="none" stroke="#0b0909" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M-6 -8L-20 14M8 -10L26 8" fill="none" stroke="#0b0909" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.7;
+tl.fromTo("#fall-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+tl.fromTo("#f-pos",{x:128,y:70},{x:142,y:192,duration:D,ease:"none"},0);
+tl.fromTo("#f-rot",{rotation:132,svgOrigin:"0 0"},{rotation:196,svgOrigin:"0 0",duration:D,ease:"none"},0);
+tl.fromTo("#streaks",{y:40},{y:-420,duration:D,ease:"none"},0);
+window.__timelines["fall"]=tl;}
+</script>
+</template>

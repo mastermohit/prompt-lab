@@ -50,8 +50,8 @@ Times are positions in the original clip's audio, which runs unbroken from start
 | 7 | 0:17.10 | 2.70 | Drawn | Falling | The boy falls slowly down through a page of writing. | deeply for a `0:17.10` | Acts out "fell deeply" |
 | 8 | 0:19.80 | 1.44 | Speaker | A girl | Back to him for the one word that matters. | girl. `0:19.80` | In sync |
 | 9 | 0:21.24 | 1.58 | Drawn | The youngest | Three sisters fade to pale ink. The youngest stays black. | Their youngest daughter, `0:21.24` | Callback to shot 4 |
-| 10 | 0:22.82 | 1.65 | Drawn | Classmates | Two schoolboys share a desk. One glances past the other. | her brother was `0:22.82` / in my class. `0:23.54` | – |
-| 11 | 0:24.47 | 5.31 | Speaker | The tailpiece | The camera finds his coat, then his smile, then his face. | The tailpiece of this story `0:26.88` / is that I met `0:28.80` | Uses the footage's own cut at 0:24.47 |
+| 10 | 0:22.82 | 1.98 | Drawn | Classmates | Two schoolboys share a desk. One glances past the other. | her brother was `0:22.82` / in my class. `0:23.54` | – |
+| 11 | 0:24.80 | 4.98 | Speaker | The tailpiece | The camera finds his coat, then his smile, then his face. | The tailpiece of this story `0:26.88` / is that I met `0:28.80` | Uses the footage's own cut at 0:24.80 |
 | 12 | 0:29.78 | 1.46 | Drawn | This very girl | The youngest again, alone, in the same pose. | this very girl `0:29.78` | Callback to shot 9 |
 | 13 | 0:31.24 | 2.64 | Drawn | Forty-five years | Same profile. Her hair turns from black to paper-white in four steps. | some forty, forty-five `0:31.24` / years later `0:32.32` | Idea shown as a change |
 | 14 | 0:33.88 | 1.46 | Drawn | London | Two older figures under umbrellas, a few steps apart. | in London `0:33.88` | Subtitle here reads "or the three leaves": check with a speaker |

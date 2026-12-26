@@ -1,0 +1,17 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#youngest-cam{position:absolute;inset:0}
+#youngest-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="youngest" data-width="1080" data-height="1920">
+<div id="youngest-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><path d="M0 285C60 282 140 288 270 284L270 289L0 290Z" fill="#0b0909" /><g transform="translate(44 285) scale(1.5 1.5)"><g id="y0"><path d="M-1 -100C-9 -101 -13 -94 -12 -87C-12 -82 -9 -79 -6 -77L-7 -73C-14 -71 -17 -66 -18 -58L-25 -14L-14 -13L-13 -2L-15 0L-2 0L-2 -13L3 -13L3 -2L2 0L13 0L9 -4L9 -14L19 -15L10 -52C11 -64 9 -71 3 -73L3 -77C6 -77 8 -79 7 -82L10 -85L7 -89C7 -96 5 -100 -1 -100Z" fill="#0b0909" /><path d="M-10 -92C-19 -84 -14 -70 -20 -58C-22 -52 -20 -46 -22 -42" fill="none" stroke="#0b0909" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(100 285) scale(1.4 1.4)"><g id="y1"><path d="M-1 -100C-9 -101 -13 -94 -12 -87C-12 -82 -9 -79 -6 -77L-7 -73C-14 -71 -17 -66 -18 -58L-25 -14L-14 -13L-13 -2L-15 0L-2 0L-2 -13L3 -13L3 -2L2 0L13 0L9 -4L9 -14L19 -15L10 -52C11 -64 9 -71 3 -73L3 -77C6 -77 8 -79 7 -82L10 -85L7 -89C7 -96 5 -100 -1 -100Z" fill="#0b0909" /><path d="M-10 -92C-19 -84 -14 -70 -20 -58C-22 -52 -20 -46 -22 -42" fill="none" stroke="#0b0909" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(154 285) scale(1.3 1.3)"><g id="y2"><path d="M-1 -100C-9 -101 -13 -94 -12 -87C-12 -82 -9 -79 -6 -77L-7 -73C-14 -71 -17 -66 -18 -58L-25 -14L-14 -13L-13 -2L-15 0L-2 0L-2 -13L3 -13L3 -2L2 0L13 0L9 -4L9 -14L19 -15L10 -52C11 -64 9 -71 3 -73L3 -77C6 -77 8 -79 7 -82L10 -85L7 -89C7 -96 5 -100 -1 -100Z" fill="#0b0909" /><path d="M-10 -92C-19 -84 -14 -70 -20 -58C-22 -52 -20 -46 -22 -42" fill="none" stroke="#0b0909" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(214 285) scale(1.25 1.25)"><g id="y3"><path d="M-1 -100C-9 -101 -13 -94 -12 -87C-12 -82 -9 -79 -6 -77L-7 -73C-14 -71 -17 -66 -18 -58L-25 -14L-14 -13L-13 -2L-15 0L-2 0L-2 -13L3 -13L3 -2L2 0L13 0L9 -4L9 -14L19 -15L10 -52C11 -64 9 -71 3 -73L3 -77C6 -77 8 -79 7 -82L10 -85L7 -89C7 -96 5 -100 -1 -100Z" fill="#0b0909" /><path d="M-10 -92C-19 -84 -14 -70 -20 -58C-22 -52 -20 -46 -22 -42" fill="none" stroke="#0b0909" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=1.6;
+tl.fromTo("#youngest-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+[0,1,2].forEach(i=>tl.fromTo("#y"+i+" path",{fill:"#0b0909",stroke:(j)=>j?"#0b0909":"none"},{fill:(j)=>j?"none":"#e9c6c4",stroke:(j)=>j?"#e9c6c4":"none",duration:.4,ease:"power1.inOut"},.14+i*.1));
+[0,1,2].forEach(i=>tl.set("#y"+i+" path:nth-child(2)",{fill:"none"},0));
+window.__timelines["youngest"]=tl;}
+</script>
+</template>

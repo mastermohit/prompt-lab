@@ -1,0 +1,16 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#profiles-cam{position:absolute;inset:0}
+#profiles-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="profiles" data-width="1080" data-height="1920">
+<div id="profiles-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><g transform="translate(112 62) scale(0.9 0.9)"><g id="pr0"><path d="M70 8C40 8 24 32 25 60C26 84 36 98 38 112C39 128 24 138 2 152L-6 215L152 215C150 176 134 158 112 149C104 145 102 138 104 131C112 133 121 131 123 124C124 119 121 116 123 112C126 110 125 107 123 105C127 103 126 100 124 97C127 93 135 92 134 87C132 80 125 71 124 60C124 28 100 8 70 8Z" fill="#d9a7a5" /><path d="M72 3C36 0 16 28 18 60C19 82 26 92 40 98C54 92 58 78 60 64C82 62 108 54 122 44C116 18 98 4 72 3Z" fill="#d9a7a5" /><path d="M26 84C8 104 18 130 4 152C-4 168 4 186 -4 204" fill="none" stroke="#d9a7a5" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(78 76) scale(0.92 0.92)"><g id="pr1"><path d="M70 8C40 8 24 32 25 60C26 84 36 98 38 112C39 128 24 138 2 152L-6 215L152 215C150 176 134 158 112 149C104 145 102 138 104 131C112 133 121 131 123 124C124 119 121 116 123 112C126 110 125 107 123 105C127 103 126 100 124 97C127 93 135 92 134 87C132 80 125 71 124 60C124 28 100 8 70 8Z" fill="#b0585b" /><path d="M72 3C36 0 16 28 18 60C19 82 26 92 40 98C54 92 58 78 60 64C82 62 108 54 122 44C116 18 98 4 72 3Z" fill="#b0585b" /><path d="M26 84C8 104 18 130 4 152C-4 168 4 186 -4 204" fill="none" stroke="#b0585b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(40 90) scale(0.92 0.92)"><g id="pr2"><path d="M70 8C40 8 24 32 25 60C26 84 36 98 38 112C39 128 24 138 2 152L-6 215L152 215C150 176 134 158 112 149C104 145 102 138 104 131C112 133 121 131 123 124C124 119 121 116 123 112C126 110 125 107 123 105C127 103 126 100 124 97C127 93 135 92 134 87C132 80 125 71 124 60C124 28 100 8 70 8Z" fill="#5d2526" /><path d="M72 3C36 0 16 28 18 60C19 82 26 92 40 98C54 92 58 78 60 64C82 62 108 54 122 44C116 18 98 4 72 3Z" fill="#5d2526" /><path d="M26 84C8 104 18 130 4 152C-4 168 4 186 -4 204" fill="none" stroke="#5d2526" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(2 104) scale(0.86 0.86)"><g id="pr3"><path d="M70 8C40 8 24 32 25 60C26 84 36 98 38 112C39 128 24 138 2 152L-6 215L152 215C150 176 134 158 112 149C104 145 102 138 104 131C112 133 121 131 123 124C124 119 121 116 123 112C126 110 125 107 123 105C127 103 126 100 124 97C127 93 135 92 134 87C132 80 125 71 124 60C124 28 100 8 70 8Z" fill="#0b0909" /><path d="M72 3C36 0 16 28 18 60C19 82 26 92 40 98C54 92 58 78 60 64C82 62 108 54 122 44C116 18 98 4 72 3Z" fill="#0b0909" /><path d="M26 84C8 104 18 130 4 152C-4 168 4 186 -4 204" fill="none" stroke="#0b0909" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=3.4333;
+tl.fromTo("#profiles-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+[[0,-120,46],[1,-82,30],[2,-42,15]].forEach(([i,x,y])=>tl.fromTo("#pr"+i,{x:x,y:y},{x:0,y:0,duration:1.5,ease:"power3.out"},.06+(2-i)*.12));
+window.__timelines["profiles"]=tl;}
+</script>
+</template>

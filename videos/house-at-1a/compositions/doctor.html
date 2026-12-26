@@ -1,0 +1,17 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden}
+#doctor-cam{position:absolute;inset:0}
+#doctor-cam svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+</style>
+<div id="root" data-composition-id="doctor" data-width="1080" data-height="1920">
+<div id="doctor-cam" data-layout-allow-overflow><svg viewBox="0 0 270 480"><g transform="translate(0 0) rotate(0) scale(1 1)" opacity="1"><path d="M14 285L14 118L40 116L40 285Z" fill="#0b0909" /><path d="M230 285L230 116L256 118L256 285Z" fill="#0b0909" /><path d="M9 119L45 113L45 107L9 112Z" fill="#0b0909" /><path d="M225 113L261 119L261 112L225 107Z" fill="#0b0909" /><rect x="19" y="160" width="15" height="13" fill="#fcf6f3"/><text x="26.500" y="170" font-size="9" text-anchor="middle" font-family="EB Garamond" font-weight="700" fill="#b3262e">1A</text><path d="M40 134L78 146L78 285L40 285Z" fill="#0b0909" /><path d="M230 134L192 146L192 285L230 285Z" fill="#0b0909" /></g><path d="M0 285C60 282 140 288 270 284L270 289L0 290Z" fill="#0b0909" /><g transform="translate(133 284) scale(1 1)"><g id="doc-walk"><g id="doc-sway"><path d="M0 -110C-8 -111 -12 -104 -11 -97C-11 -92 -8 -89 -5 -87L-5 -83C-15 -82 -19 -76 -19 -68L-22 -26L-17 -25L-15 -4L-16 0L-2 0L-1 -26L3 -26L4 -4L3 0L17 0L12 -4L16 -26L21 -27L18 -68C18 -77 13 -82 5 -83L5 -87C8 -87 9 -89 9 -92L12 -95L9 -99C9 -106 7 -110 0 -110Z" fill="#0b0909" /><path d="M16 -46L40 -44L38 -24L14 -26Z" fill="#0b0909" /><path d="M22 -46C22 -54 34 -54 34 -45" fill="none" stroke="#0b0909" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g></g></g></svg></div>
+</div>
+<script>
+{const tl=gsap.timeline({paused:true});const D=2.9;
+tl.fromTo("#doctor-cam",{scale:1,transformOrigin:"50% 48%"},{scale:1.05,duration:D,ease:"none"},0);
+tl.fromTo("#doc-walk",{scale:.8,svgOrigin:"0 0"},{scale:1.3,svgOrigin:"0 0",duration:D,ease:"none"},0);
+for(let i=0;i<9;i++)tl.set("#doc-sway",{rotation:i%2?2.2:-2.2,y:i%2?0:-1.6,svgOrigin:"0 0"},i*.32);
+window.__timelines["doctor"]=tl;}
+</script>
+</template>

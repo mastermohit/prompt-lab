@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>The house at 1A: 30-second test</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Garamond Bold";src:url("assets/fonts/eb-garamond-latin-700-normal.woff2") format("woff2");font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fcfcfc}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+#pages,#pages img,#grain,#grain i{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#pages{z-index:1} #pages img,#grain i{opacity:0}
+video{position:absolute;left:0;top:422px;width:1080px;height:690px;object-fit:cover;z-index:3}
+#grain{z-index:8;mix-blend-mode:overlay;opacity:.3;pointer-events:none}
+.scene{z-index:5}
+.cap{position:absolute;left:60px;width:960px;top:1194px;height:108px;line-height:108px;text-align:center;white-space:nowrap;font:700 82px/108px "Garamond Bold";color:#0b0909;z-index:9;text-shadow:0 0 8px #fff,0 0 14px #fff}
+.cap::before{content:"";position:absolute;z-index:-1;left:50%;top:-8px;bottom:-14px;width:var(--w);margin-left:calc(var(--w)/-2);background:#fffaf8;opacity:.93;border-radius:50px;filter:blur(13px)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="29.8" data-width="1080" data-height="1920">
+<div id="pages" data-layout-ignore>
+<img id="pg0" src="assets/pages/p00.jpg" alt="" />
+<img id="pg1" src="assets/pages/p01.jpg" alt="" />
+<img id="pg2" src="assets/pages/p02.jpg" alt="" />
+<img id="pg3" src="assets/pages/p03.jpg" alt="" />
+<img id="pg4" src="assets/pages/p04.jpg" alt="" />
+<img id="pg5" src="assets/pages/p05.jpg" alt="" />
+<img id="pg6" src="assets/pages/p06.jpg" alt="" />
+<img id="pg7" src="assets/pages/p07.jpg" alt="" />
+<img id="pg8" src="assets/pages/p08.jpg" alt="" />
+<img id="pg9" src="assets/pages/p09.jpg" alt="" />
+<img id="pg10" src="assets/pages/p10.jpg" alt="" />
+<img id="pg11" src="assets/pages/p11.jpg" alt="" />
+<img id="pg12" src="assets/pages/p12.jpg" alt="" />
+<img id="pg13" src="assets/pages/p13.jpg" alt="" />
+<img id="pg14" src="assets/pages/p14.jpg" alt="" />
+<img id="pg15" src="assets/pages/p15.jpg" alt="" />
+<img id="pg16" src="assets/pages/p16.jpg" alt="" />
+<img id="pg17" src="assets/pages/p17.jpg" alt="" />
+<img id="pg18" src="assets/pages/p18.jpg" alt="" />
+<img id="pg19" src="assets/pages/p19.jpg" alt="" />
+<img id="pg20" src="assets/pages/p20.jpg" alt="" />
+</div>
+<video id="v01" class="clip" data-start="0.0" data-duration="1.2333" data-track-index="0" src="assets/s01.mp4" muted playsinline></video>
+<video id="v02" class="clip" data-start="1.2333" data-duration="1.9333" data-track-index="0" src="assets/s02.mp4" muted playsinline></video>
+<video id="v06" class="clip" data-start="12.9333" data-duration="4.1667" data-track-index="0" src="assets/s06.mp4" muted playsinline></video>
+<video id="v08" class="clip" data-start="19.8" data-duration="1.4333" data-track-index="0" src="assets/s08.mp4" muted playsinline></video>
+<video id="v11" class="clip" data-start="24.8" data-duration="5.0" data-track-index="0" src="assets/s11.mp4" muted playsinline></video>
+<div id="doctor" class="scene" data-composition-id="doctor" data-composition-src="compositions/doctor.html" data-start="3.1667" data-duration="2.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="four" class="scene" data-composition-id="four" data-composition-src="compositions/four.html" data-start="6.0667" data-duration="3.4333" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="profiles" class="scene" data-composition-id="profiles" data-composition-src="compositions/profiles.html" data-start="9.5" data-duration="3.4333" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="fall" class="scene" data-composition-id="fall" data-composition-src="compositions/fall.html" data-start="17.1" data-duration="2.7" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="youngest" class="scene" data-composition-id="youngest" data-composition-src="compositions/youngest.html" data-start="21.2333" data-duration="1.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="desk" class="scene" data-composition-id="desk" data-composition-src="compositions/desk.html" data-start="22.8333" data-duration="1.9667" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="grain" data-layout-ignore><i id="gr0" style="background:url(assets/grain0.png)"></i><i id="gr1" style="background:url(assets/grain1.png)"></i><i id="gr2" style="background:url(assets/grain2.png)"></i><i id="gr3" style="background:url(assets/grain3.png)"></i><i id="gr4" style="background:url(assets/grain4.png)"></i><i id="gr5" style="background:url(assets/grain5.png)"></i></div>
+<div id="cap1" class="clip cap" data-start="0.0" data-duration="1.2333" data-track-index="2" style="--w:614px">That's it, 1A.</div>
+<div id="cap2" class="clip cap" data-start="1.2333" data-duration="0.8" data-track-index="2" style="--w:470px">used to be</div>
+<div id="cap3" class="clip cap" data-start="2.0333" data-duration="1.1333" data-track-index="2" style="--w:866px">the house of a doctor</div>
+<div id="cap4" class="clip cap" data-start="3.5333" data-duration="2.5333" data-track-index="2" style="--w:362px">who had</div>
+<div id="cap5" class="clip cap" data-start="6.0667" data-duration="2.1" data-track-index="2" style="--w:542px">who had four</div>
+<div id="cap6" class="clip cap" data-start="8.1667" data-duration="1.3333" data-track-index="2" style="--w:866px">of the most beautiful</div>
+<div id="cap7" class="clip cap" data-start="9.5" data-duration="1.0" data-track-index="2" style="--w:794px">beautiful daughters</div>
+<div id="cap8" class="clip cap" data-start="10.5" data-duration="2.4333" data-track-index="2" style="--w:722px">you've ever seen.</div>
+<div id="cap9" class="clip cap" data-start="12.9333" data-duration="1.7333" data-track-index="2" style="--w:470px">And I fell</div>
+<div id="cap10" class="clip cap" data-start="14.6667" data-duration="2.4333" data-track-index="2" style="--w:182px">so</div>
+<div id="cap11" class="clip cap" data-start="17.1" data-duration="2.7" data-track-index="2" style="--w:542px">deeply for a</div>
+<div id="cap12" class="clip cap" data-start="19.8" data-duration="1.4333" data-track-index="2" style="--w:290px">girl.</div>
+<div id="cap13" class="clip cap" data-start="21.2333" data-duration="1.6" data-track-index="2" style="--w:974px">Their youngest daughter,</div>
+<div id="cap14" class="clip cap" data-start="22.8333" data-duration="0.7" data-track-index="2" style="--w:650px">her brother was</div>
+<div id="cap15" class="clip cap" data-start="23.5333" data-duration="1.2667" data-track-index="2" style="--w:542px">in my class.</div>
+<div id="cap16" class="clip cap" data-start="26.8667" data-duration="1.9333" data-track-index="2" style="--w:1082px">The tailpiece of this story</div>
+<div id="cap17" class="clip cap" data-start="28.8" data-duration="1.0" data-track-index="2" style="--w:578px">is that I met</div>
+<audio id="voice" data-start="0" data-duration="29.8" data-track-index="3" data-volume="1" src="assets/voice.m4a"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+// [frame, page]: the writing flickers in drawn shots and holds still in speaker shots
+const PAGES=[[0, 4], [37, 1], [95, 0], [98, 5], [100, 2], [103, 12], [106, 4], [108, 15], [111, 8], [114, 1], [116, 20], [119, 7], [122, 11], [124, 16], [127, 10], [130, 3], [132, 13], [135, 18], [137, 6], [140, 17], [143, 9], [145, 14], [148, 19], [151, 0], [153, 5], [156, 2], [159, 12], [161, 4], [164, 15], [167, 8], [169, 1], [172, 20], [175, 7], [177, 11], [180, 16], [182, 10], [185, 3], [187, 13], [190, 18], [193, 6], [195, 17], [198, 9], [201, 14], [203, 19], [206, 0], [209, 5], [211, 2], [214, 12], [217, 4], [219, 15], [222, 8], [224, 1], [227, 20], [230, 7], [232, 11], [235, 16], [238, 10], [240, 3], [243, 13], [246, 18], [248, 6], [251, 17], [254, 9], [256, 14], [259, 19], [262, 0], [264, 5], [267, 2], [270, 12], [272, 4], [275, 15], [278, 8], [280, 1], [283, 20], [285, 7], [288, 11], [290, 16], [293, 10], [296, 3], [298, 13], [301, 18], [304, 6], [306, 17], [309, 9], [312, 14], [314, 19], [317, 0], [320, 5], [322, 2], [325, 12], [327, 4], [330, 15], [333, 8], [335, 1], [338, 20], [341, 7], [343, 11], [346, 16], [349, 10], [351, 3], [354, 13], [357, 18], [359, 6], [362, 17], [365, 9], [367, 14], [370, 19], [373, 0], [375, 5], [378, 2], [381, 12], [383, 4], [386, 15], [388, 14], [513, 8], [516, 1], [518, 20], [521, 7], [524, 11], [526, 16], [529, 10], [532, 3], [534, 13], [537, 18], [540, 6], [542, 17], [545, 9], [548, 14], [550, 19], [553, 0], [555, 5], [558, 2], [561, 12], [563, 4], [566, 15], [569, 8], [571, 1], [574, 20], [577, 7], [579, 11], [582, 16], [585, 10], [587, 3], [590, 13], [593, 18], [594, 9], [637, 6], [640, 17], [642, 9], [645, 14], [648, 19], [650, 0], [653, 5], [656, 2], [658, 12], [661, 4], [664, 15], [666, 8], [669, 1], [672, 20], [674, 7], [677, 11], [679, 16], [682, 10], [685, 3], [688, 13], [690, 18], [693, 6], [696, 17], [698, 9], [701, 14], [704, 19], [706, 0], [709, 5], [712, 2], [714, 12], [717, 4], [720, 15], [722, 8], [725, 1], [727, 20], [730, 7], [733, 11], [735, 16], [738, 10], [741, 3], [743, 13], [744, 11]];
+let on=null;
+PAGES.forEach(([f,p])=>{if(on!==null&&on!==p)tl.set("#pg"+on,{opacity:0},f/30);tl.set("#pg"+p,{opacity:1},f/30);on=p;});
+// softer ink while the pages flicker, to keep brightness swings down
+[[3.1666666666666665, 6.066666666666666], [6.066666666666666, 9.5], [9.5, 12.933333333333334], [17.1, 19.8], [21.233333333333334, 22.833333333333332], [22.833333333333332, 24.8]].forEach(([a,b])=>{tl.set("#pages",{opacity:.68},a);});
+[1.2333333333333334, 12.933333333333334, 19.8, 24.8].forEach(a=>tl.set("#pages",{opacity:1},a));
+// film grain changes every second frame
+for(let f=0;f<894;f+=2){const g=(f/2*5)%6;if(f)tl.set("#gr"+(((f-2)/2*5)%6),{opacity:0},f/30);tl.set("#gr"+g,{opacity:1},f/30);}
+window.__timelines=window.__timelines||{};
+window.__timelines["main"]=tl;
+</script>
+</body>
+</html>
